@@ -20,10 +20,10 @@
 ### Currently Building
 **[ARM Operating System](https://github.com/BJL156/ARM-Operating-System)**
 
-Developing an operating system from scratch for AArch64 that supports user programs. It currently supports loading in programs from a custom-built filesystem and running them within userspace. The long-term goal is to run user programs that are pre-compiled with my custom C compiler and assembler.
+Developing an operating system from scratch for AArch64 that supports user programs. It currently supports loading in programs from a custom-built filesystem and running them within userspace. The long-term goal is to run user programs that were pre-compiled with my custom C compiler and assembler.
 
 ### AArch64 Toolchain Roadmap
-I'm implementing each stage of the toolchain myself rather than relying on existing compiler toolchain (such as GNU), with the goal of understanding the entire path from source code to a final executable.
+I'm implementing each stage of the toolchain myself rather than relying on existing compiler toolchain, with the goal of understanding the entire path from source code all the way down to a final executable.
 
 <p align="center">
   <img src="toolchain.svg" width="800">
@@ -31,7 +31,7 @@ I'm implementing each stage of the toolchain myself rather than relying on exist
 
 - [x] **[Expression VM Calculator](https://github.com/BJL156/Expression-VM-Calculator)**: Lexer, Reverse Polish conversion, bytecode generation, and virtual machine executor.
 - [x] **[Custom ISA + CPU Simulator](https://github.com/BJL156/CPU-Simulator)**: Designed a custom instruction set (ISA) and CPU bytecode simulator for it.
-- [x] **[ARM Assembler](https://github.com/BJL156/ARM-Assembler)**: Converts AArch64 assembly directly into ELF64 executables.
+- [x] **[ARM Assembler](https://github.com/BJL156/ARM-Assembler)**: Translates AArch64 assembly directly into ELF64 executables.
 - [x] **[ARM C Compiler](https://github.com/BJL156/ARM-C-Compiler)**: Converts a subset of C into AArch64 assembly for use with my assembler.
 - [ ] **[ARM Operating System](https://github.com/BJL156/ARM-Operating-System)** (*Current Project*): Compile code using the toolchain on a custom-built operating system.
 
