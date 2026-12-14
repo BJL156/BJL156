@@ -43,7 +43,7 @@ I'm implementing each stage of the toolchain myself rather than relying on exist
 Built a 3D software rasterizer from scratch in C++, implementing core graphics pipeline operations on the CPU without relying on graphics APIs for rasterization.
 
 - Implemented triangle rasterization, depth buffering, and perspective-correct interpolation.
-- Developed 3D transformation pipelines and texture-mapped mesh rendering.
+- Developed a 3D transformation pipeline.
 - Created a custom vector and matrix mathematics library for 3D graphics calculations.
 - Built a rendering loop for continuous frame generation and display.
 
