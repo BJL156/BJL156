@@ -20,7 +20,7 @@
 ### Currently Building
 **[ARM Operating System](https://github.com/BJL156/ARM-Operating-System)**
 
-Developing an operating system from scratch for AArch64 that supports user programs. It currently supports loading in programs from a custom-built filesystem and running them within userspace. The long-term goal is to run user programs that were pre-compiled with my custom C compiler and assembler.
+Developing an operating system from scratch for AArch64 systems that supports having the ability to run user programs. It currently supports loading in programs from a custom-built filesystem and running them within userspace. The long-term goal is to run user programs that were pre-compiled with my custom C compiler and assembler.
 
 ### AArch64 Toolchain Roadmap
 I'm implementing each stage of the toolchain myself rather than relying on existing compiler toolchain, with the goal of understanding the entire path from source code all the way down to a final executable.
